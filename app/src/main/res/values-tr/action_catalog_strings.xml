@@ -1039,4 +1039,8 @@
     <string name="catalog_action_file_preview_description" formatted="false">Fotoğrafı, PDF\'i ya da metin dosyasını gösterir; diğer dosyalar uygun bir uygulamada açılır</string>
     <string name="catalog_action_file_preview_field_path_label" formatted="false">Dosya</string>
     <string name="catalog_action_file_preview_field_path_hint" formatted="false">Örneğin {{ Photo }} ya da {{ Pdf }}</string>
+    <string name="catalog_action_dark_set_name" formatted="false">Karanlık modu ayarla</string>
+    <string name="catalog_action_dark_set_description" formatted="false">Telefonun koyu temasını açar ya da kapatır (Shizuku gerekir)</string>
+    <string name="catalog_action_dark_set_field_state_label" formatted="false">Durum</string>
+    <string name="catalog_action_dark_set_field_state_hint" formatted="false">on (aç) / off (kapat) / toggle (değiştir)</string>
 </resources>

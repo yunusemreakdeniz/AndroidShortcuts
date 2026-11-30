@@ -127,6 +127,7 @@ object ActionCatalog {
         define("mobile.toggle", ActionCategory.SETTINGS, ActionRetrySafety.NEVER, ::MobileDataAction),
         define("hotspot.toggle", ActionCategory.SETTINGS, ActionRetrySafety.NEVER, ::WifiHotspotAction),
         // NEVER, not IDEMPOTENT: "toggle" recomputes from the live value, so a retry flips back.
+        define("dark.set", ActionCategory.SETTINGS, ActionRetrySafety.IDEMPOTENT, ::DarkModeAction),
         define("aod.set", ActionCategory.SETTINGS, ActionRetrySafety.NEVER, ::AlwaysOnDisplayAction),
         define("screen.timeout", ActionCategory.SETTINGS, ActionRetrySafety.IDEMPOTENT, ::ScreenTimeoutAction),
         // IDEMPOTENT: the same name and value written twice leaves the same setting.

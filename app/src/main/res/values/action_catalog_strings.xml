@@ -1041,4 +1041,8 @@
     <string name="catalog_action_file_preview_description" formatted="false">Show a photo, PDF or text file; other files open in a fitting app</string>
     <string name="catalog_action_file_preview_field_path_label" formatted="false">File</string>
     <string name="catalog_action_file_preview_field_path_hint" formatted="false">For example {{ Photo }} or {{ Pdf }}</string>
+    <string name="catalog_action_dark_set_name" formatted="false">Set Dark Mode</string>
+    <string name="catalog_action_dark_set_description" formatted="false">Turn the phone's dark theme on or off (needs Shizuku)</string>
+    <string name="catalog_action_dark_set_field_state_label" formatted="false">State</string>
+    <string name="catalog_action_dark_set_field_state_hint" formatted="false">on / off / toggle</string>
 </resources>

@@ -124,6 +124,10 @@ class ShizukuPowerBackendTest {
                 listOf("settings", "put", "secure", "doze_always_on", "1"),
                 listOf("settings", "put", "secure", "doze_always_on", "0"),
             ),
+            "dark.set" to listOf(
+                listOf("cmd", "uimode", "night", "yes"),
+                listOf("cmd", "uimode", "night", "no"),
+            ),
             "screenshot.take" to listOf(listOf("screencap", "-p")),
             "reboot" to listOf(listOf("svc", "power", "reboot")),
             "screen.off" to listOf(listOf("input", "keyevent", "223")),

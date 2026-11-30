@@ -209,4 +209,5 @@
     <string name="capability_media_key_ready" formatted="false">媒体键派发可用。</string>
     <string name="capability_volume_restricted" formatted="false">除非OpenTasker具有使用中合格的前台服务路径，否则Android 17会限制音量更改。</string>
     <string name="capability_volume_policy" formatted="false">可能需要勿扰模式策略访问权限。</string>
+    <string name="capability_dark_mode_unsupported" formatted="false">切换系统深色主题需要Shizuku权限；否则Android只允许系统应用更改。</string>
 </resources>

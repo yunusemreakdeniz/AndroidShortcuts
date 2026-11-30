@@ -152,6 +152,7 @@ private fun declaredActionSummaryRes(actionId: String): Int = when (actionId) {
     "mobile.toggle",
     "hotspot.toggle",
     "aod.set",
+    "dark.set",
     "wifi.scan",
     "vpn.tunnel",
     "screen.timeout",
@@ -1122,6 +1123,18 @@ fun registerActionMetadata() {
             fields = listOf(
                 ActionField("var", R.string.catalog_action_wifi_scan_field_var_label, FieldType.TEXT, required = false, hintRes = R.string.catalog_action_wifi_scan_field_var_hint),
                 ActionField("limit", R.string.catalog_action_wifi_scan_field_limit_label, FieldType.NUMBER, required = false, hintRes = R.string.catalog_action_wifi_scan_field_limit_hint, numberRule = integerRule(1, WifiScanAction.MAX_RESULTS.toLong())),
+            )
+        )
+    )
+
+    ActionMetadataRegistry.register(
+        ActionMetadata(
+            id = "dark.set",
+            nameRes = R.string.catalog_action_dark_set_name,
+            descriptionRes = R.string.catalog_action_dark_set_description,
+            categoryRes = R.string.catalog_category_settings,
+            fields = listOf(
+                ActionField("state", R.string.catalog_action_dark_set_field_state_label, FieldType.DROPDOWN, required = true, hintRes = R.string.catalog_action_dark_set_field_state_hint, options = toggleOptions),
             )
         )
     )

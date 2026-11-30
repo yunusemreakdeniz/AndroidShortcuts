@@ -75,7 +75,7 @@ Her döngü turu bu listeden sıradaki işleri alır; biten satır işaretlenir.
 - [x] Wi-Fi, Bluetooth, Rahatsız etme, parlaklık, ses, fener, duvar kağıdı (var)
 - [x] Pil seviyesini al, şarj durumu
 - [x] Ağ bilgisi (tür, IP, VPN, ücretli) ve cihaz bilgisi (ad, model, Android, dil, ekran); SSID konum izni ister, sonraya
-- [ ] Karanlık modu aç/kapat (izin gerektirir)
+- [x] Karanlık modu aç/kapat (dark.set; Shizuku ile, Android bunu sıradan uygulamalara açmıyor)
 - [ ] Ekranı kaydet / ekran görüntüsü (kısmen var)
 
 ## I. Uygulamalar

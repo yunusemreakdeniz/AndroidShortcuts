@@ -315,6 +315,11 @@ internal object ShizukuCommandPolicy {
             listOf("settings", "put", "secure", "doze_always_on", "1"),
             listOf("settings", "put", "secure", "doze_always_on", "0"),
         ),
+        // The same switch as the Dark theme tile: the UiModeManager service applies it at once.
+        "dark.set" to listOf(
+            listOf("cmd", "uimode", "night", "yes"),
+            listOf("cmd", "uimode", "night", "no"),
+        ),
         "screenshot.take" to listOf(
             listOf("screencap", "-p"),
         ),

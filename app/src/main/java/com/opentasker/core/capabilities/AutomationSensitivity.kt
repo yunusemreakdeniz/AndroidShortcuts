@@ -169,6 +169,7 @@ object AutomationSensitivityRegistry {
         "volume.set",
         "airplane.toggle",
         "aod.set",
+        "dark.set",
         "wifi.scan",
         "vpn.tunnel",
         "mobile.toggle",

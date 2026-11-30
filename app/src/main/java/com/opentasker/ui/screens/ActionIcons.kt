@@ -7,6 +7,7 @@ import androidx.compose.material.icons.automirrored.outlined.List
 import androidx.compose.material.icons.outlined.Alarm
 import androidx.compose.material.icons.outlined.Apps
 import androidx.compose.material.icons.outlined.BatteryStd
+import androidx.compose.material.icons.outlined.DarkMode
 import androidx.compose.material.icons.outlined.QrCode2
 import androidx.compose.material.icons.outlined.Visibility
 import androidx.compose.material.icons.outlined.QrCodeScanner
@@ -74,6 +75,7 @@ private val exactIcons: Map<String, ImageVector> = mapOf(
     "image.resize" to Icons.Outlined.Photo,
     "pdf.create" to Icons.AutoMirrored.Outlined.Article,
     "audio.record" to Icons.Outlined.Mic,
+    "dark.set" to Icons.Outlined.DarkMode,
     "qr.create" to Icons.Outlined.QrCode2,
     "qr.read" to Icons.Outlined.QrCodeScanner,
     "calendar.add" to Icons.Outlined.Event,

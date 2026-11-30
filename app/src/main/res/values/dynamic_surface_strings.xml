@@ -214,4 +214,5 @@
     <string name="capability_media_key_ready" formatted="false">Media-key dispatch is available.</string>
     <string name="capability_volume_restricted" formatted="false">Android 17 restricts volume changes unless OpenTasker has a while-in-use eligible foreground-service path.</string>
     <string name="capability_volume_policy" formatted="false">May require Do Not Disturb policy access.</string>
+    <string name="capability_dark_mode_unsupported" formatted="false">Switching the system dark theme needs Shizuku permission; Android otherwise keeps it for system apps.</string>
 </resources>

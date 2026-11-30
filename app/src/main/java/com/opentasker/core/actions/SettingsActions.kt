@@ -511,6 +511,42 @@ class ScreenTimeoutAction : DeclaredAction(ActionCatalog.require("screen.timeout
  * action fails when the device did not actually change, rather than reporting a Success the user
  * can see is false.
  */
+class DarkModeAction : DeclaredAction(ActionCatalog.require("dark.set")) {
+
+    override suspend fun run(ctx: ActionContext, args: Map<String, String>): ActionResult {
+        val state = args["state"]?.lowercase() ?: "toggle"
+        val current = isDarkNow(ctx)
+        val target = when (state) {
+            "on" -> true
+            "off" -> false
+            "toggle" -> !current
+            else -> return ActionResult.Failure("invalid dark mode state: $state")
+        }
+        ctx.logger("Dark mode: $state")
+        if (target == current) return ActionResult.Success
+        val result = ctx.runShizukuAction("dark.set", "Dark mode", if (target) 0 else 1)
+        if (result !is ActionResult.Success) return result
+        val manager = ctx.app.getSystemService(android.app.UiModeManager::class.java)
+        val applied = manager?.nightMode
+        return if (applied == null || (applied == android.app.UiModeManager.MODE_NIGHT_YES) == target) {
+            ActionResult.Success
+        } else {
+            ActionResult.Failure("Dark mode did not change; this build ignored the request.")
+        }
+    }
+
+    /** The system theme as the phone shows it now, including an automatic schedule's current choice. */
+    private fun isDarkNow(ctx: ActionContext): Boolean {
+        val manager = ctx.app.getSystemService(android.app.UiModeManager::class.java)
+        return when (manager?.nightMode) {
+            android.app.UiModeManager.MODE_NIGHT_YES -> true
+            android.app.UiModeManager.MODE_NIGHT_NO -> false
+            else -> (ctx.app.resources.configuration.uiMode and android.content.res.Configuration.UI_MODE_NIGHT_MASK) ==
+                android.content.res.Configuration.UI_MODE_NIGHT_YES
+        }
+    }
+}
+
 class AlwaysOnDisplayAction : DeclaredAction(ActionCatalog.require("aod.set")) {
 
     override suspend fun run(ctx: ActionContext, args: Map<String, String>): ActionResult {
