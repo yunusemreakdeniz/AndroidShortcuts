@@ -219,14 +219,14 @@ private fun AutomationCard(profile: Profile, task: Task?, onToggle: (Boolean) ->
 @Composable
 private fun AskBeforeRunningChip(profileId: Long) {
     val context = androidx.compose.ui.platform.LocalContext.current
-    var ask by androidx.compose.runtime.remember(profileId) {
+    val ask = androidx.compose.runtime.remember(profileId) {
         androidx.compose.runtime.mutableStateOf(com.opentasker.core.engine.AskBeforeRunning.isOn(context, profileId))
     }
     androidx.compose.material3.FilterChip(
-        selected = ask,
+        selected = ask.value,
         onClick = {
-            ask = !ask
-            com.opentasker.core.engine.AskBeforeRunning.set(context, profileId, ask)
+            ask.value = !ask.value
+            com.opentasker.core.engine.AskBeforeRunning.set(context, profileId, ask.value)
         },
         label = { Text(stringResource(R.string.automation_ask_chip), style = MaterialTheme.typography.labelSmall) },
     )
