@@ -11,7 +11,13 @@ object OpenTaskerBundleTextImport {
     }
 
     internal fun normalize(rawText: String): String {
-        val text = rawText.removePrefix("\uFEFF").trim()
+        val pasted = rawText.removePrefix("\uFEFF").trim()
+        // A shared shortcut ("KISAYOL1:…", maybe inside a chat message) unpacks to bundle JSON.
+        val text = if (ShortcutShareCode.contains(pasted)) {
+            requireNotNull(ShortcutShareCode.decodeOrNull(pasted)) { "The shared shortcut code is damaged or incomplete." }
+        } else {
+            pasted
+        }
         require(text.isNotEmpty()) { "OpenTasker bundle text is empty." }
         require(text.length <= OPEN_TASKER_BUNDLE_TEXT_MAX_BYTES) {
             "OpenTasker bundle text is larger than 8 MB."

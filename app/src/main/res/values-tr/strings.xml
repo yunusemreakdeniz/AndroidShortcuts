@@ -962,4 +962,13 @@
     <string name="automation_battery_above">Pil %%%1$s veya üstü</string>
     <string name="automation_charging_on">Şarj takılı%1$s</string>
     <string name="automation_charging_off">Şarj çıkarıldı%1$s</string>
+    <string name="shortcut_share">Paylaş</string>
+    <string name="shortcut_share_title">“%1$s” kısayolunu paylaş</string>
+    <string name="shortcut_share_message">“%1$s” kısayolu. Eklemek için bu mesajı Kısayollar ile paylaş:</string>
+    <string name="shortcut_share_qr">Kısayolun QR kodu</string>
+    <string name="shortcut_share_hint">Kodu başka bir telefonun kamerasıyla okut ya da metin olarak gönder. Kısayollar eklemeden önce kısayolun ne yaptığını gösterir.</string>
+    <string name="shortcut_share_too_big_for_qr">Bu kısayol QR koda sığmayacak kadar uzun; metin olarak gönder.</string>
+    <string name="shortcut_share_failed">Bu kısayol paylaşım için hazırlanamadı.</string>
+    <string name="shortcut_share_send">Gönder</string>
+    <string name="shortcut_share_copy">Kopyala</string>
 </resources>

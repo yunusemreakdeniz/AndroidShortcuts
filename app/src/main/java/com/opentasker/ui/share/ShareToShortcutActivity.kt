@@ -62,6 +62,17 @@ class ShareToShortcutActivity : ComponentActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        // A shortcut someone shared ("KISAYOL1:…") opens the app's import review instead of running one.
+        val sharedText = intent.getStringExtra(android.content.Intent.EXTRA_TEXT).orEmpty()
+        if (com.opentasker.core.transfer.ShortcutShareCode.contains(sharedText)) {
+            com.opentasker.core.transfer.ShortcutShareCode.pending.value = sharedText
+            startActivity(
+                android.content.Intent(this, com.opentasker.app.MainActivity::class.java)
+                    .addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK or android.content.Intent.FLAG_ACTIVITY_CLEAR_TOP),
+            )
+            finish()
+            return
+        }
         val event = runCatching { ShareContextEvents.parseIntent(intent) }.getOrNull()
         if (event == null) {
             Toast.makeText(this, R.string.share_invalid, Toast.LENGTH_LONG).show()

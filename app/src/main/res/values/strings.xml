@@ -2205,4 +2205,13 @@
     <string name="automation_battery_above">Battery %1$s%% or higher</string>
     <string name="automation_charging_on">Charger connected%1$s</string>
     <string name="automation_charging_off">Charger disconnected%1$s</string>
+    <string name="shortcut_share">Share</string>
+    <string name="shortcut_share_title">Share “%1$s”</string>
+    <string name="shortcut_share_message">The “%1$s” shortcut. Share this message to Kısayollar to add it:</string>
+    <string name="shortcut_share_qr">QR code of the shortcut</string>
+    <string name="shortcut_share_hint">Scan the code with another phone’s camera, or send it as text. Kısayollar shows what the shortcut does before adding it.</string>
+    <string name="shortcut_share_too_big_for_qr">This shortcut is too long for a QR code; send it as text instead.</string>
+    <string name="shortcut_share_failed">This shortcut could not be prepared for sharing.</string>
+    <string name="shortcut_share_send">Send</string>
+    <string name="shortcut_share_copy">Copy</string>
 </resources>

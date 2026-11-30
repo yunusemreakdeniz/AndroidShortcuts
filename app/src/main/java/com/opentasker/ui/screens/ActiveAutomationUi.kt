@@ -1,5 +1,6 @@
 package com.opentasker.ui.screens
 
+import com.opentasker.core.transfer.ShortcutShareCode
 import android.content.Intent
 import android.net.Uri
 import androidx.activity.compose.BackHandler
@@ -513,6 +514,7 @@ fun ActiveAutomationUi(
     LaunchedEffect(Unit) {
         snackbarHostState.showUiMessages(viewModel.messages, context, viewModel::undo)
     }
+    LaunchedEffect(Unit) { ShortcutShareCode.pending.collect { code -> code?.let { ShortcutShareCode.pending.value = null; viewModel.previewPastedImport(it, BuildConfig.VERSION_NAME) } } }
     val lifecycleOwner = LocalLifecycleOwner.current
     LaunchedEffect(screen) {
         if (screen == OpenTaskerScreen.Diagnostics) {

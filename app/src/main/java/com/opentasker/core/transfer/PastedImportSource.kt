@@ -22,7 +22,7 @@ object PastedImportSource {
 
     fun classify(rawText: String): PastedImportKind {
         val text = normalize(rawText)
-        return if (text.startsWith("<")) PastedImportKind.TASKER_XML else PastedImportKind.OPEN_TASKER_JSON
+        return if (text.startsWith("<") && !ShortcutShareCode.contains(text)) PastedImportKind.TASKER_XML else PastedImportKind.OPEN_TASKER_JSON
     }
 
     /**

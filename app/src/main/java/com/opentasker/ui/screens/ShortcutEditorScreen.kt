@@ -97,6 +97,8 @@ internal fun ShortcutEditorScreen(
     val styles = rememberShortcutStyles()
     val pinIcon = rememberPinIcon(task, styles)
     var styling by remember { mutableStateOf(false) }
+    var sharing by remember { mutableStateOf(false) }
+    if (sharing) ShareShortcutDialog(task = task, onDismiss = { sharing = false })
     if (styling) {
         ShortcutStyleDialog(
             task = task,
@@ -129,6 +131,7 @@ internal fun ShortcutEditorScreen(
                     DropdownMenuItem(text = { Text(stringResource(R.string.shortcut_editor_rename)) }, onClick = { menuOpen = false; onRename() })
                     DropdownMenuItem(text = { Text(stringResource(R.string.shortcut_style_title)) }, onClick = { menuOpen = false; styling = true })
                     DropdownMenuItem(text = { Text(stringResource(R.string.shortcut_add_to_home)) }, onClick = { menuOpen = false; onPin(pinIcon()) })
+                    DropdownMenuItem(text = { Text(stringResource(R.string.shortcut_share)) }, onClick = { menuOpen = false; sharing = true })
                     DropdownMenuItem(text = { Text(stringResource(R.string.shortcut_editor_details)) }, onClick = { menuOpen = false; onOpenDetails() })
                     DropdownMenuItem(
                         text = { Text(stringResource(R.string.shortcut_editor_delete_shortcut), color = MaterialTheme.colorScheme.error) },

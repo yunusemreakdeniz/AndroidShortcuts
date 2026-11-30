@@ -94,7 +94,7 @@ Her döngü turu bu listeden sıradaki işleri alır; biten satır işaretlenir.
 
 ## K. Paylaşım ve sesli komut
 - [~] Kısayolu dosya olarak dışa/içe aktar (paketler var)
-- [ ] Kısayol bağlantısı / QR ile paylaş
+- [x] Kısayolu QR kod ya da metin kodu (KISAYOL1:…) olarak paylaş; alan taraf Kısayollar ile paylaşınca içe aktarma incelemesi açılır
 - [~] Uygulama simgesine uzun basınca en yeni 4 kısayol (dinamik kısayollar; asistan bunları görebilir). Tam App Actions sırada
 - [~] MacroDroid ve Tasker içe aktarma (var)
 
