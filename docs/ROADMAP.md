@@ -89,8 +89,8 @@ Her döngü turu bu listeden sıradaki işleri alır; biten satır işaretlenir.
 
 ## J. Otomasyon tetikleyicileri
 - [x] Saat, gün, konum, Wi-Fi, Bluetooth, şarj, uygulama, bildirim, NFC, USB, push (var)
-- [ ] Pil seviyesi eşiği tetikleyicisi (kolay şablon)
-- [ ] Otomasyonu çalıştırmadan önce sor (onay bildirimi)
+- [x] Pil seviyesi eşiği tetikleyicisi (otomasyon sihirbazında "Pil şu seviyenin altına düşünce")
+- [x] Otomasyonu çalıştırmadan önce sor: kartta "Önce sor"; tetiklenince Çalıştır düğmeli bildirim
 
 ## K. Paylaşım ve sesli komut
 - [~] Kısayolu dosya olarak dışa/içe aktar (paketler var)

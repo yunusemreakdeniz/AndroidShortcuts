@@ -2197,4 +2197,8 @@
     <string name="audio_record_title">Recording</string>
     <string name="audio_record_elapsed">%1$d:%2$02d</string>
     <string name="audio_record_done">Done</string>
+    <string name="automation_ask_channel">Automations that ask first</string>
+    <string name="automation_ask_text">Tap to run %1$s</string>
+    <string name="automation_ask_run">Run</string>
+    <string name="automation_ask_chip">Ask first</string>
 </resources>

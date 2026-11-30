@@ -660,6 +660,13 @@ class AutomationService : Service() {
                 if (enterTask == null) dispatchedWithoutEnterTask += profile.id else dispatchedWithoutEnterTask -= profile.id
             }
         }
+        if (enterTask != null && AskBeforeRunning.isOn(this, profile.id)) {
+            // "Ask before running": a notification with a Run button stands in for the run.
+            if (!AskBeforeRunning.ask(this, profile, enterTask)) {
+                logProfileSkippedRun(profile, enterTask, "Ask before running is on, but notifications are off, so nobody could be asked.")
+            }
+            return
+        }
         if (enterTask != null) {
             dispatchTask(profile, enterTask, isExit = false, initialVariables = EventTaskVariables.from(event))
         }

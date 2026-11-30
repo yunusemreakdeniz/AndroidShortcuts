@@ -954,4 +954,8 @@
     <string name="audio_record_title">Kaydediliyor</string>
     <string name="audio_record_elapsed">%1$d:%2$02d</string>
     <string name="audio_record_done">Bitti</string>
+    <string name="automation_ask_channel">Önce soran otomasyonlar</string>
+    <string name="automation_ask_text">%1$s kısayolunu çalıştırmak için dokun</string>
+    <string name="automation_ask_run">Çalıştır</string>
+    <string name="automation_ask_chip">Önce sor</string>
 </resources>

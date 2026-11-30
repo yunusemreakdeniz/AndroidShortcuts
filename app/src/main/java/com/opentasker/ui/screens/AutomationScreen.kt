@@ -203,13 +203,33 @@ private fun AutomationCard(profile: Profile, task: Task?, onToggle: (Boolean) ->
                     )
                 }
             }
+            Column(horizontalAlignment = Alignment.CenterHorizontally) {
             Switch(
                 checked = profile.enabled,
                 onCheckedChange = onToggle,
                 modifier = Modifier.semantics { contentDescription = switchLabel },
             )
+            AskBeforeRunningChip(profile.id)
+            }
         }
     }
+}
+
+/** Shortcuts' "Ask Before Running": tap to have this automation ask with a notification first. */
+@Composable
+private fun AskBeforeRunningChip(profileId: Long) {
+    val context = androidx.compose.ui.platform.LocalContext.current
+    var ask by androidx.compose.runtime.remember(profileId) {
+        androidx.compose.runtime.mutableStateOf(com.opentasker.core.engine.AskBeforeRunning.isOn(context, profileId))
+    }
+    androidx.compose.material3.FilterChip(
+        selected = ask,
+        onClick = {
+            ask = !ask
+            com.opentasker.core.engine.AskBeforeRunning.set(context, profileId, ask)
+        },
+        label = { Text(stringResource(R.string.automation_ask_chip), style = MaterialTheme.typography.labelSmall) },
+    )
 }
 
 /** The design's "New automation" tiles; each starts the automation with that kind of trigger. */
