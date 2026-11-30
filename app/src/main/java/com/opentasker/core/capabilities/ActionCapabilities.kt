@@ -138,6 +138,7 @@ object ActionCapabilityRegistry {
         // runtime by the ACCESS_LOCAL_NETWORK policy, which fails closed with a Setup pointer.
         "http.request",
         "http.get",
+        "text.translate",
         "http.post",
         "integration.home_assistant.webhook",
         "mqtt.publish",

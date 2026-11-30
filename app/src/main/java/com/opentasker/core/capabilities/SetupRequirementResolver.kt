@@ -221,7 +221,7 @@ object SetupRequirementResolver {
             "sms.send" -> add(SetupRequirement.SMS)
             "contacts.lookup" -> add(SetupRequirement.CONTACTS)
             "dnd.set", "zen.rule.set", "zen.rule.clear", "ringer.set", "volume.set", "media.mute" -> add(SetupRequirement.DND)
-            "http.request", "http.get", "http.post", "integration.home_assistant.webhook", "mqtt.publish", "ping", "download", "wol" -> add(SetupRequirement.LOCAL_NETWORK)
+            "http.request", "http.get", "http.post", "integration.home_assistant.webhook", "mqtt.publish", "ping", "download", "wol", "text.translate" -> add(SetupRequirement.LOCAL_NETWORK)
             // Termux and Shizuku are optional integrations, not permission blockers.
             "script.termux.run", "script.shizuku.run" -> Unit
             "scene.show", "scene.overlay" -> add(SetupRequirement.OVERLAY)

@@ -158,6 +158,7 @@ object ActionCatalog {
         define("file.list", ActionCategory.FILE, ActionRetrySafety.IDEMPOTENT, ::ListFilesAction),
         define("http.request", ActionCategory.NET, ActionRetrySafety.NEVER, ::HttpRequestAction),
         define("http.get", ActionCategory.NET, ActionRetrySafety.IDEMPOTENT, ::HttpGetAction),
+        define("text.translate", ActionCategory.NET, ActionRetrySafety.IDEMPOTENT, ::TranslateTextAction),
         define("http.post", ActionCategory.NET, ActionRetrySafety.NEVER, ::HttpPostAction),
         define("ime.info", ActionCategory.SETTINGS, ActionRetrySafety.IDEMPOTENT, ::ImeInfoAction),
         define("ime.set", ActionCategory.SETTINGS, ActionRetrySafety.NEVER, ::ImeSetAction),

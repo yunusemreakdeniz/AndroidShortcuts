@@ -69,7 +69,7 @@ Her döngü turu bu listeden sıradaki işleri alır; biten satır işaretlenir.
 - [x] Ses kaydı (audio.record: sayaçlı Bitti/Vazgeç penceresi, isteğe bağlı süre; Recordings/….m4a)
 - [~] Müzik kontrolü (oynat/duraklat/sonraki var)
 - [~] PDF oluştur: metinden çok sayfalı A4 (pdf.create); görselden PDF sırada
-- [ ] Metni çevir (çevrimdışı veya servis)
+- [x] Metni çevir (text.translate; MyMemory servisi, açıklamada metnin gönderildiği yazar; çevrimdışı çeviri Google servisi gerektirdiği için yok)
 
 ## H. Cihaz
 - [x] Wi-Fi, Bluetooth, Rahatsız etme, parlaklık, ses, fener, duvar kağıdı (var)

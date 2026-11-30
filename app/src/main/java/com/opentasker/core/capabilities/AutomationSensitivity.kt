@@ -136,6 +136,7 @@ object AutomationSensitivityRegistry {
         "maps.directions",
         "http.request",
         "http.get",
+        "text.translate",
         "http.post",
         "integration.home_assistant.webhook",
         "mqtt.publish",

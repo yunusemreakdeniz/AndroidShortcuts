@@ -193,6 +193,7 @@ private fun declaredActionSummaryRes(actionId: String): Int = when (actionId) {
     "integration.home_assistant.webhook",
     "mqtt.publish",
     "http.get",
+    "text.translate",
     "http.post",
     "ping",
     "download",
@@ -2064,6 +2065,20 @@ private fun registerInteractiveActionMetadata() {
                 ActionField("text", R.string.catalog_action_pdf_create_field_text_label, FieldType.MULTILINE, required = true, hintRes = R.string.catalog_action_pdf_create_field_text_hint),
                 ActionField("name", R.string.catalog_action_pdf_create_field_name_label, hintRes = R.string.catalog_action_pdf_create_field_name_hint),
                 ActionField("var", R.string.catalog_action_pdf_create_field_var_label, hintRes = R.string.catalog_action_pdf_create_field_var_hint),
+            ),
+        )
+    )
+    ActionMetadataRegistry.register(
+        ActionMetadata(
+            id = "text.translate",
+            nameRes = R.string.catalog_action_text_translate_name,
+            descriptionRes = R.string.catalog_action_text_translate_description,
+            categoryRes = R.string.catalog_category_network,
+            fields = listOf(
+                ActionField("text", R.string.catalog_action_text_translate_field_text_label, FieldType.MULTILINE, required = true, hintRes = R.string.catalog_action_text_translate_field_text_hint),
+                ActionField("to", R.string.catalog_action_text_translate_field_to_label, hintRes = R.string.catalog_action_text_translate_field_to_hint),
+                ActionField("from", R.string.catalog_action_text_translate_field_from_label, hintRes = R.string.catalog_action_text_translate_field_from_hint),
+                ActionField("var", R.string.catalog_action_text_translate_field_var_label, hintRes = R.string.catalog_action_text_translate_field_var_hint),
             ),
         )
     )

@@ -1043,4 +1043,14 @@
     <string name="catalog_action_dark_set_description" formatted="false">Telefonun koyu temasını açar ya da kapatır (Shizuku gerekir)</string>
     <string name="catalog_action_dark_set_field_state_label" formatted="false">Durum</string>
     <string name="catalog_action_dark_set_field_state_hint" formatted="false">on (aç) / off (kapat) / toggle (değiştir)</string>
+    <string name="catalog_action_text_translate_name" formatted="false">Metni çevir</string>
+    <string name="catalog_action_text_translate_description" formatted="false">500 karaktere kadar metni çevirir. Metin internet üzerinden MyMemory çeviri servisine (translated.net) gönderilir</string>
+    <string name="catalog_action_text_translate_field_text_label" formatted="false">Metin</string>
+    <string name="catalog_action_text_translate_field_text_hint" formatted="false">Örneğin {{ Input }}</string>
+    <string name="catalog_action_text_translate_field_to_label" formatted="false">Hedef dil</string>
+    <string name="catalog_action_text_translate_field_to_hint" formatted="false">Dil kodu, örneğin en, de, ar (varsayılan tr)</string>
+    <string name="catalog_action_text_translate_field_from_label" formatted="false">Kaynak dil</string>
+    <string name="catalog_action_text_translate_field_from_hint" formatted="false">Boş: dili kendisi bulur</string>
+    <string name="catalog_action_text_translate_field_var_label" formatted="false">Şuraya kaydet</string>
+    <string name="catalog_action_text_translate_field_var_hint" formatted="false">Değişken adı (varsayılan Translated)</string>
 </resources>

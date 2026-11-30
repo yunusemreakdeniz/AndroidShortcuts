@@ -1045,4 +1045,14 @@
     <string name="catalog_action_dark_set_description" formatted="false">Turn the system dark theme on or off (needs Shizuku)</string>
     <string name="catalog_action_dark_set_field_state_label" formatted="false">State</string>
     <string name="catalog_action_dark_set_field_state_hint" formatted="false">on / off / toggle</string>
+    <string name="catalog_action_text_translate_name" formatted="false">Translate Text</string>
+    <string name="catalog_action_text_translate_description" formatted="false">Translate up to 500 characters. The text is sent to the MyMemory translation service (translated.net) over the internet</string>
+    <string name="catalog_action_text_translate_field_text_label" formatted="false">Text</string>
+    <string name="catalog_action_text_translate_field_text_hint" formatted="false">For example {{ Input }}</string>
+    <string name="catalog_action_text_translate_field_to_label" formatted="false">To</string>
+    <string name="catalog_action_text_translate_field_to_hint" formatted="false">Language code, e.g. en, de, ar (default tr)</string>
+    <string name="catalog_action_text_translate_field_from_label" formatted="false">From</string>
+    <string name="catalog_action_text_translate_field_from_hint" formatted="false">Empty: detect the language</string>
+    <string name="catalog_action_text_translate_field_var_label" formatted="false">Save to</string>
+    <string name="catalog_action_text_translate_field_var_hint" formatted="false">Variable name (default Translated)</string>
 </resources>

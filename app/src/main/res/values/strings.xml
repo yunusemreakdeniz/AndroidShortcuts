@@ -2217,4 +2217,5 @@
     <string name="quick_look_done">Done</string>
     <string name="quick_look_open">Open in…</string>
     <string name="var_label_shortcut_result">Shortcut result</string>
+    <string name="var_label_translated">Translation</string>
 </resources>
