@@ -1015,4 +1015,16 @@
     <string name="catalog_action_message_send_field_to_hint" formatted="false">Ülke koduyla telefon, örn. +90 555 000 00 00; boşsa kişiyi sen seçersin</string>
     <string name="catalog_action_message_send_field_text_label" formatted="false">Mesaj</string>
     <string name="catalog_action_message_send_field_text_hint" formatted="false">Örneğin Yoldayım, pil %{{ Battery }}</string>
+    <string name="catalog_action_qr_create_name" formatted="false">QR kod oluştur</string>
+    <string name="catalog_action_qr_create_description" formatted="false">Metni ya da bağlantıyı kısayol dosyalarında bir QR kod görseline çevirir</string>
+    <string name="catalog_action_qr_create_field_text_label" formatted="false">Metin</string>
+    <string name="catalog_action_qr_create_field_text_hint" formatted="false">Bağlantı, Wi-Fi bilgisi ya da herhangi bir metin, örneğin {{ Input }}</string>
+    <string name="catalog_action_qr_create_field_var_label" formatted="false">Şuraya kaydet</string>
+    <string name="catalog_action_qr_create_field_var_hint" formatted="false">Değişken adı (varsayılan Qr; Photos/qr_….png gibi bir yol tutar)</string>
+    <string name="catalog_action_qr_read_name" formatted="false">QR kodu oku</string>
+    <string name="catalog_action_qr_read_description" formatted="false">Bir fotoğraftaki QR kodu ya da barkodu bulur, içindeki metni verir</string>
+    <string name="catalog_action_qr_read_field_path_label" formatted="false">Görsel</string>
+    <string name="catalog_action_qr_read_field_path_hint" formatted="false">Örneğin Fotoğraf çek adımından {{ Photo }}</string>
+    <string name="catalog_action_qr_read_field_var_label" formatted="false">Şuraya kaydet</string>
+    <string name="catalog_action_qr_read_field_var_hint" formatted="false">Değişken adı (varsayılan Qr)</string>
 </resources>

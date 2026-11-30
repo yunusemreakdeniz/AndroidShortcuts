@@ -486,7 +486,7 @@ private fun dialogFailure(outcome: InteractiveDialogCoordinator.Outcome): Action
     }
 }
 
-private fun dialogOutput(args: Map<String, String>, defaultName: String): String? =
+internal fun dialogOutput(args: Map<String, String>, defaultName: String): String? =
     VariableNamePolicy.normalize(args["var"]?.takeIf(String::isNotBlank) ?: defaultName)
 
 /** Ask for Input: a text, number, URL or multi-line field; the answer goes into a variable. */

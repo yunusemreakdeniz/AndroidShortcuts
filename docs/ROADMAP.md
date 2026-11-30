@@ -65,7 +65,7 @@ Her döngü turu bu listeden sıradaki işleri alır; biten satır işaretlenir.
 ## G. Medya ve belgeler
 - [~] Fotoğraf çek (sistem kamerası, Photos/); video kaydet sırada
 - [~] Görseli yeniden boyutlandır ve jpg/png dönüştür; kırpma sırada
-- [ ] QR kod oluştur ve oku
+- [x] QR kod oluştur ve oku (qr.create, qr.read; ZXing core, Google servisi gerekmez; kamera için Fotoğraf çek + QR kodu oku)
 - [ ] Ses kaydı
 - [~] Müzik kontrolü (oynat/duraklat/sonraki var)
 - [~] PDF oluştur: metinden çok sayfalı A4 (pdf.create); görselden PDF sırada

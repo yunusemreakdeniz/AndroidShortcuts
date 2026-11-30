@@ -60,6 +60,8 @@ object AutomationSensitivityRegistry {
         "photo.take",
         "image.resize",
         "pdf.create",
+        "qr.create",
+        "qr.read",
         "calendar.add",
         "file.pick",
         "var.set",

@@ -949,4 +949,5 @@
     <string name="cond_operator_position">last</string>
     <string name="cond_is_set">doluysa</string>
     <string name="cond_not_set">boşsa</string>
+    <string name="var_label_qr">QR kodu</string>
 </resources>

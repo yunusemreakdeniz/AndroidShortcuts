@@ -387,7 +387,7 @@ private fun ActionBlock(
                         modifier = Modifier.padding(top = 4.dp),
                     ) {
                         val operatorLast = stringResource(R.string.cond_operator_position) == "last"
-                        val shown = if (operatorLast && parts.size == 3 && parts[1].word != null) listOf(parts[0], parts[2], parts[1]) else parts
+                        val shown = conditionInOrder(parts, operatorLast, parts.getOrNull(1)?.word?.let { stringResource(it) })
                         shown.forEach { part ->
                             if (part.variable) {
                                 VariablePill(part.text)
@@ -464,11 +464,12 @@ private fun blockParts(action: ActionSpec): List<BlockPart> {
     action.args.entries
         .filter { (key, value) -> value.isNotBlank() && key != "var" }
         .take(3)
-        .forEach { (key, value) ->
+        .forEach { (key, raw) ->
             if (ActionArgumentSensitivity.isSensitive(action.type, key, action.args)) {
                 parts += BlockPart(ActionArgumentSensitivity.REDACTED, variable = false)
                 return@forEach
             }
+            val value = raw.lines().map(String::trim).filter(String::isNotEmpty).joinToString(", ")
             var last = 0
             VARIABLE_REFERENCE.findAll(value).forEach { match ->
                 value.substring(last, match.range.first).trim().takeIf(String::isNotEmpty)?.let { parts += BlockPart(it.take(60), false) }
@@ -478,6 +479,20 @@ private fun blockParts(action: ActionSpec): List<BlockPart> {
             value.substring(last).trim().takeIf(String::isNotEmpty)?.let { parts += BlockPart(it.take(60), false) }
         }
     return parts
+}
+
+/**
+ * Puts a condition's words in the language's order, joining the plain value and the operator
+ * word into one text so they wrap and space naturally: [Seçim] "Kahve ise".
+ */
+private fun conditionInOrder(parts: List<BlockPart>, operatorLast: Boolean, word: String?): List<BlockPart> {
+    if (parts.size != 3 || parts[1].word == null || word == null) return parts
+    val (left, _, right) = parts
+    return when {
+        !operatorLast -> listOf(left, BlockPart(word, false), right)
+        right.variable -> listOf(left, right, BlockPart(word, false))
+        else -> listOf(left, BlockPart("${right.text} $word", false))
+    }
 }
 
 /** The variable the block writes first, as Shortcuts shows a step's result. */

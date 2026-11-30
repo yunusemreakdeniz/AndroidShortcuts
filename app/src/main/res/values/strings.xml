@@ -2192,4 +2192,5 @@
     <string name="cond_operator_position">middle</string>
     <string name="cond_is_set">has a value</string>
     <string name="cond_not_set">is empty</string>
+    <string name="var_label_qr">QR code</string>
 </resources>

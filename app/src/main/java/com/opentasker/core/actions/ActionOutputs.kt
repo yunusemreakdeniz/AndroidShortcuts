@@ -404,6 +404,12 @@ internal fun declaredActionOutputs(actionId: String): List<ActionOutputDefinitio
     "file.pick" -> listOf(
         output("path", ActionValueType.TEXT, nameArgumentKeys = listOf("var"), defaultName = "File"),
     )
+    "qr.create" -> listOf(
+        output("path", ActionValueType.TEXT, nameArgumentKeys = listOf("var"), defaultName = "Qr"),
+    )
+    "qr.read" -> listOf(
+        output("text", ActionValueType.TEXT, nameArgumentKeys = listOf("var"), defaultName = "Qr"),
+    )
     "pdf.create" -> listOf(
         output("path", ActionValueType.TEXT, nameArgumentKeys = listOf("var"), defaultName = "Pdf"),
     )

@@ -1017,4 +1017,16 @@
     <string name="catalog_action_message_send_field_to_hint" formatted="false">Phone number with country code, e.g. +90 555 000 00 00; empty lets you pick</string>
     <string name="catalog_action_message_send_field_text_label" formatted="false">Message</string>
     <string name="catalog_action_message_send_field_text_hint" formatted="false">For example On my way, {{ Battery }}% battery</string>
+    <string name="catalog_action_qr_create_name" formatted="false">Make QR Code</string>
+    <string name="catalog_action_qr_create_description" formatted="false">Turn text or a link into a QR code image in the shortcut files</string>
+    <string name="catalog_action_qr_create_field_text_label" formatted="false">Text</string>
+    <string name="catalog_action_qr_create_field_text_hint" formatted="false">A link, Wi-Fi details or any text, e.g. {{ Input }}</string>
+    <string name="catalog_action_qr_create_field_var_label" formatted="false">Save to</string>
+    <string name="catalog_action_qr_create_field_var_hint" formatted="false">Variable name (default Qr; holds a path like Photos/qr_….png)</string>
+    <string name="catalog_action_qr_read_name" formatted="false">Read QR Code</string>
+    <string name="catalog_action_qr_read_description" formatted="false">Find a QR code or barcode in a photo and get its text</string>
+    <string name="catalog_action_qr_read_field_path_label" formatted="false">Image</string>
+    <string name="catalog_action_qr_read_field_path_hint" formatted="false">For example {{ Photo }} from Take Photo</string>
+    <string name="catalog_action_qr_read_field_var_label" formatted="false">Save to</string>
+    <string name="catalog_action_qr_read_field_var_hint" formatted="false">Variable name (default Qr)</string>
 </resources>

@@ -63,6 +63,8 @@ object ActionCapabilityRegistry {
         "photo.take",
         "image.resize",
         "pdf.create",
+        "qr.create",
+        "qr.read",
         "calendar.add",
         "file.pick",
         // Read the battery broadcast or compute locally.

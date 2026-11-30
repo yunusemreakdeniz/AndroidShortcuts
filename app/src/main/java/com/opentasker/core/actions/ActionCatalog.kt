@@ -105,6 +105,8 @@ object ActionCatalog {
         define("photo.take", ActionCategory.MEDIA, ActionRetrySafety.NEVER, ::TakePhotoAction),
         define("image.resize", ActionCategory.MEDIA, ActionRetrySafety.IDEMPOTENT, ::ResizeImageAction),
         define("pdf.create", ActionCategory.FILE, ActionRetrySafety.IDEMPOTENT, ::MakePdfAction),
+        define("qr.create", ActionCategory.MEDIA, ActionRetrySafety.IDEMPOTENT, ::MakeQrCodeAction),
+        define("qr.read", ActionCategory.MEDIA, ActionRetrySafety.IDEMPOTENT, ::ReadQrCodeAction),
         define("calendar.add", ActionCategory.APP, ActionRetrySafety.NEVER, ::AddCalendarEventAction),
         define("file.pick", ActionCategory.FILE, ActionRetrySafety.NEVER, ::PickFileAction),
         define("result.show", ActionCategory.SYSTEM, ActionRetrySafety.NEVER, ::ShowResultAction),

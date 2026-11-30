@@ -224,6 +224,8 @@ private fun declaredActionSummaryRes(actionId: String): Int = when (actionId) {
     "photo.take",
     "image.resize",
     "pdf.create",
+    "qr.create",
+    "qr.read",
     "calendar.add",
     "file.pick",
     "battery.get",
@@ -2047,6 +2049,30 @@ private fun registerInteractiveActionMetadata() {
                 ActionField("text", R.string.catalog_action_pdf_create_field_text_label, FieldType.MULTILINE, required = true, hintRes = R.string.catalog_action_pdf_create_field_text_hint),
                 ActionField("name", R.string.catalog_action_pdf_create_field_name_label, hintRes = R.string.catalog_action_pdf_create_field_name_hint),
                 ActionField("var", R.string.catalog_action_pdf_create_field_var_label, hintRes = R.string.catalog_action_pdf_create_field_var_hint),
+            ),
+        )
+    )
+    ActionMetadataRegistry.register(
+        ActionMetadata(
+            id = "qr.create",
+            nameRes = R.string.catalog_action_qr_create_name,
+            descriptionRes = R.string.catalog_action_qr_create_description,
+            categoryRes = R.string.catalog_category_media,
+            fields = listOf(
+                ActionField("text", R.string.catalog_action_qr_create_field_text_label, FieldType.MULTILINE, required = true, hintRes = R.string.catalog_action_qr_create_field_text_hint),
+                ActionField("var", R.string.catalog_action_qr_create_field_var_label, hintRes = R.string.catalog_action_qr_create_field_var_hint),
+            ),
+        )
+    )
+    ActionMetadataRegistry.register(
+        ActionMetadata(
+            id = "qr.read",
+            nameRes = R.string.catalog_action_qr_read_name,
+            descriptionRes = R.string.catalog_action_qr_read_description,
+            categoryRes = R.string.catalog_category_media,
+            fields = listOf(
+                ActionField("path", R.string.catalog_action_qr_read_field_path_label, required = true, hintRes = R.string.catalog_action_qr_read_field_path_hint),
+                ActionField("var", R.string.catalog_action_qr_read_field_var_label, hintRes = R.string.catalog_action_qr_read_field_var_hint),
             ),
         )
     )

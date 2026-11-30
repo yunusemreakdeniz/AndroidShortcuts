@@ -69,6 +69,8 @@ private val exactIcons: Map<String, ImageVector> = mapOf(
     "photo.take" to Icons.Outlined.PhotoCamera,
     "image.resize" to Icons.Outlined.Photo,
     "pdf.create" to Icons.AutoMirrored.Outlined.Article,
+    "qr.create" to Icons.Outlined.QrCode2,
+    "qr.read" to Icons.Outlined.QrCodeScanner,
     "calendar.add" to Icons.Outlined.Event,
     "file.pick" to Icons.Outlined.Folder,
     "file.share" to Icons.Outlined.Share,
