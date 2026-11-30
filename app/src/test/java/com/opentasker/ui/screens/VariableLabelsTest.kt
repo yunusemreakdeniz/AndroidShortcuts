@@ -1,6 +1,6 @@
 package com.opentasker.ui.screens
 
-import com.opentasker.R
+import com.opentasker.app.R
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
 import org.junit.Test

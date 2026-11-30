@@ -3,7 +3,7 @@ package com.opentasker.ui.screens
 import androidx.annotation.StringRes
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.res.stringResource
-import com.opentasker.R
+import com.opentasker.app.R
 
 /**
  * Friendly names for the variables steps write by default ("Choice", "Input"…), shown in the
