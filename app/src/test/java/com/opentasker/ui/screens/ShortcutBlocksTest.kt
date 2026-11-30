@@ -53,4 +53,12 @@ class ShortcutBlocksTest {
     fun anUnbalancedEndNeverGoesNegative() {
         assertEquals(listOf(0, 0), blockDepths(listOf(ActionSpec(type = "flow.endif"), ActionSpec(type = "log"))))
     }
+
+    @Test
+    fun aNewRunShortcutStepKeepsWhatTheShortcutReturns() {
+        val added = appendWithBlockCloser(emptyList(), ActionSpec(type = "task.run", args = mapOf("task" to "Hava")))
+        assertEquals(SHORTCUT_RESULT_VARIABLE, added.single().args["returnVariable"])
+        val own = appendWithBlockCloser(emptyList(), ActionSpec(type = "task.run", args = mapOf("task" to "Hava", "returnVariable" to "Weather")))
+        assertEquals("Weather", own.single().args["returnVariable"])
+    }
 }

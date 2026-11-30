@@ -266,7 +266,7 @@
     <string name="catalog_action_task_run_field_task_label" formatted="false">Task id or name</string>
     <string name="catalog_action_task_run_field_task_hint" formatted="false">Toggle Wi-Fi</string>
     <string name="catalog_action_task_run_field_return_variable_label" formatted="false">Store the returned value in</string>
-    <string name="catalog_action_task_run_field_return_variable_hint" formatted="false">%result</string>
+    <string name="catalog_action_task_run_field_return_variable_hint" formatted="false">Variable name (ShortcutResult on a new step)</string>
     <string name="catalog_action_task_run_field_reset_return_variable_label" formatted="false">Clear it before the task runs</string>
     <string name="catalog_action_task_run_field_reset_return_variable_hint" formatted="false">If the task returns nothing, the variable stays unset instead of keeping an older value</string>
     <string name="catalog_action_task_stop_name" formatted="false">Stop Task</string>
@@ -294,7 +294,7 @@
       <string name="catalog_action_flow_stop_name" formatted="false">Stop</string>
       <string name="catalog_action_flow_stop_description" formatted="false">Halt the rest of the task immediately</string>
       <string name="catalog_action_flow_stop_field_value_label" formatted="false">Return this value to the task that ran it</string>
-      <string name="catalog_action_flow_stop_field_value_hint" formatted="false">%total</string>
+      <string name="catalog_action_flow_stop_field_value_hint" formatted="false">For example {{ Result }}</string>
       <string name="catalog_action_flow_try_name" formatted="false">Try</string>
       <string name="catalog_action_flow_try_description" formatted="false">Run a bounded, retryable block and optionally handle its failure with Catch</string>
       <string name="catalog_action_flow_try_field_max_attempts_label" formatted="false">Maximum attempts</string>

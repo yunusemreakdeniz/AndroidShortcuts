@@ -973,4 +973,5 @@
     <string name="shortcut_share_copy">Kopyala</string>
     <string name="quick_look_done">Bitti</string>
     <string name="quick_look_open">Şununla aç…</string>
+    <string name="var_label_shortcut_result">Kısayol sonucu</string>
 </resources>

@@ -33,6 +33,7 @@ private val DEFAULT_VARIABLE_LABELS: Map<String, Int> = mapOf(
     "photo" to R.string.var_label_photo,
     "random" to R.string.var_label_random,
     "result" to R.string.var_label_result,
+    "shortcutresult" to R.string.var_label_shortcut_result,
     "url" to R.string.var_label_url,
     "data" to R.string.var_label_data,
     "joined" to R.string.var_label_joined,

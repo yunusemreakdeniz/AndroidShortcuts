@@ -15,6 +15,10 @@ private val blockClosers = mapOf(
  */
 internal fun appendWithBlockCloser(actions: List<ActionSpec>, added: ActionSpec): List<ActionSpec> {
     if (added.type == "menu.choose") return actions + added + menuBranches(added)
+    // Like Shortcuts, a called shortcut's output is there to use right away as a magic variable.
+    if (added.type == "task.run" && added.args["returnVariable"].isNullOrBlank()) {
+        return actions + added.copy(args = added.args + ("returnVariable" to SHORTCUT_RESULT_VARIABLE))
+    }
     val closer = blockClosers[added.type] ?: return actions + added
     return actions + added + ActionSpec(type = closer)
 }
@@ -60,3 +64,6 @@ internal fun blockDepths(actions: List<com.opentasker.core.model.ActionSpec>): L
         }
     }
 }
+
+/** Where a newly added Run Shortcut step keeps what the called shortcut returns with Stop. */
+internal const val SHORTCUT_RESULT_VARIABLE = "ShortcutResult"

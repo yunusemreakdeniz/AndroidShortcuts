@@ -54,7 +54,7 @@ Her döngü turu bu listeden sıradaki işleri alır; biten satır işaretlenir.
 - [~] Eğer / değilse, Her biri için tekrarla, Bekle, Durdur, Kısayol çalıştır (motor var)
 - [x] N kez tekrarla: Her biri için + 1:N aralığı; Eğer/Her biri için/Dene eklenince kapanış adımı da otomatik eklenir
 - [x] Menü dalları: Menüden seç eklenince her seçenek için bir Eğer bloğu (Seçim == seçenek) kendiliğinden eklenir
-- [ ] Kısayola girdi verip çıktısını alma (task.run girdileri var; çıktı dönüşü)
+- [x] Kısayola girdi verip çıktısını alma: "Durdur ve sonucu ver" değeri, yeni "Kısayolu çalıştır" adımında "Kısayol sonucu" değişkenine gelir
 
 ## F. Web
 - [x] URL aç, HTTP isteği (GET/POST/…), webhook

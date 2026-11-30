@@ -2216,4 +2216,5 @@
     <string name="shortcut_share_copy">Copy</string>
     <string name="quick_look_done">Done</string>
     <string name="quick_look_open">Open in…</string>
+    <string name="var_label_shortcut_result">Shortcut result</string>
 </resources>
