@@ -958,4 +958,8 @@
     <string name="automation_ask_text">%1$s kısayolunu çalıştırmak için dokun</string>
     <string name="automation_ask_run">Çalıştır</string>
     <string name="automation_ask_chip">Önce sor</string>
+    <string name="automation_battery_below">Pil %%%1$s veya altı</string>
+    <string name="automation_battery_above">Pil %%%1$s veya üstü</string>
+    <string name="automation_charging_on">Şarj takılı%1$s</string>
+    <string name="automation_charging_off">Şarj çıkarıldı%1$s</string>
 </resources>

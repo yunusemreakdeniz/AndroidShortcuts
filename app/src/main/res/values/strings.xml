@@ -2201,4 +2201,8 @@
     <string name="automation_ask_text">Tap to run %1$s</string>
     <string name="automation_ask_run">Run</string>
     <string name="automation_ask_chip">Ask first</string>
+    <string name="automation_battery_below">Battery %1$s%% or lower</string>
+    <string name="automation_battery_above">Battery %1$s%% or higher</string>
+    <string name="automation_charging_on">Charger connected%1$s</string>
+    <string name="automation_charging_off">Charger disconnected%1$s</string>
 </resources>

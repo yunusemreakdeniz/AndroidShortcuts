@@ -142,6 +142,7 @@ internal fun AutomationScreen(
 private fun AutomationCard(profile: Profile, task: Task?, onToggle: (Boolean) -> Unit, onOpen: () -> Unit) {
     val triggers = profile.contexts.map { spec ->
         val title = stringResource(contextTitleRes(spec.type))
+        stateTriggerText(spec)?.let { (res, value) -> return@map stringResource(res, value) }
         val detail = triggerDetail(spec)
         if (detail == null) title else stringResource(R.string.automation_trigger_with_detail, title, detail)
     }
@@ -284,5 +285,20 @@ private fun triggerDetail(spec: com.opentasker.core.model.ContextSpec): String? 
     return when {
         start != null && end != null -> "$start–$end"
         else -> start ?: end
+    }
+}
+
+/** Battery and charging triggers read as a sentence ("Battery 20% or lower") instead of "Device state". */
+internal fun stateTriggerText(spec: com.opentasker.core.model.ContextSpec): Pair<Int, String>? {
+    if (spec.type != ContextType.STATE) return null
+    val value = spec.config["value"]?.trim().orEmpty()
+    return when (spec.config["key"]) {
+        "battery_level" -> when (spec.config["operator"]) {
+            "<=", "<" -> R.string.automation_battery_below to value
+            ">=", ">" -> R.string.automation_battery_above to value
+            else -> null
+        }
+        "charging" -> (if (value == "true") R.string.automation_charging_on else R.string.automation_charging_off) to ""
+        else -> null
     }
 }
