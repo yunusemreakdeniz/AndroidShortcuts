@@ -91,7 +91,7 @@
 | App | 18 | send message (WhatsApp, Telegram, SMS), add calendar event, set alarm, start timer, compose email, call number, share, directions, launch intent, launch app, publish shortcut, kill, archive, unarchive, go home, open URL, SMS, screenshot |
 | File | 8 | read, write, append, delete, list, select file, share file, make PDF |
 | Network | 10 | HTTP Request, Home Assistant webhook, MQTT publish, legacy GET/POST aliases, ping, download, Wake-on-LAN, WireGuard and Tailscale tunnels, network details |
-| Media | 14 | play, beep, stop, pause, resume, play/pause, next, previous, rewind, fast forward, mute, select photo, resize image, take photo |
+| Media | 16 | play, beep, stop, pause, resume, play/pause, next, previous, rewind, fast forward, mute, select photo, resize image, take photo, make QR code, read QR code |
 | System | 9 | battery level, device details, vibrate, clipboard set, reboot, lock, screen off, wake, log |
 | Notification | 4 | notify/toast, progress, cancel, TTS speak |
 | Dialog | 7 | ask for input, choose from menu, choose from list, ask for date, dictate text, show alert, show result |
