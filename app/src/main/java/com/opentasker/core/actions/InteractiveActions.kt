@@ -47,6 +47,7 @@ internal object InteractiveDialogCoordinator {
     const val KIND_FILE = "file"
     const val KIND_CAMERA = "camera"
     const val KIND_AUDIO = "audio"
+    const val KIND_PREVIEW = "preview"
     const val EXTRA_DATE_MODE = "com.opentasker.dialog.DATE_MODE"
     const val EXTRA_LANGUAGE = "com.opentasker.dialog.LANGUAGE"
 
@@ -133,6 +134,9 @@ class InteractiveDialogActivity : Activity() {
             InteractiveDialogCoordinator.KIND_FILE -> startFilePicker()
             InteractiveDialogCoordinator.KIND_CAMERA -> startCamera()
             InteractiveDialogCoordinator.KIND_AUDIO -> startAudio()
+            InteractiveDialogCoordinator.KIND_PREVIEW -> preview = QuickLookSheet(this) { reply(it) }.also {
+                it.show(intent.getStringExtra(QuickLookSheet.EXTRA_PATH).orEmpty())
+            }
             else -> dialog = buildDialog().also { it.show() }
         }
     }
@@ -202,6 +206,7 @@ class InteractiveDialogActivity : Activity() {
     }
 
     private var audio: AudioRecorderSheet? = null
+    private var preview: QuickLookSheet? = null
 
     private fun startAudio() {
         if (checkSelfPermission(android.Manifest.permission.RECORD_AUDIO) == android.content.pm.PackageManager.PERMISSION_GRANTED) {
@@ -474,6 +479,8 @@ class InteractiveDialogActivity : Activity() {
         // Leaving the recorder some other way stops the microphone and drops the half recording.
         audio?.finish(keep = false)
         audio = null
+        preview?.close()
+        preview = null
         dialog?.setOnDismissListener(null)
         dialog?.dismiss()
         dialog = null

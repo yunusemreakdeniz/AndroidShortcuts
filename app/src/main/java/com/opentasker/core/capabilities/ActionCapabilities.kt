@@ -56,6 +56,7 @@ object ActionCapabilityRegistry {
         "menu.choose",
         "alert.show",
         "result.show",
+        "file.preview",
         "list.choose",
         "date.ask",
         "dictate.text",

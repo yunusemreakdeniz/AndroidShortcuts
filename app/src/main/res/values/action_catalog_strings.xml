@@ -1037,4 +1037,8 @@
     <string name="catalog_action_audio_record_field_seconds_hint" formatted="false">Empty: until you tap Done (at most 8 minutes)</string>
     <string name="catalog_action_audio_record_field_var_label" formatted="false">Save to</string>
     <string name="catalog_action_audio_record_field_var_hint" formatted="false">Variable name (default Recording; holds a path like Recordings/….m4a)</string>
+    <string name="catalog_action_file_preview_name" formatted="false">Quick Look</string>
+    <string name="catalog_action_file_preview_description" formatted="false">Show a photo, PDF or text file; other files open in a fitting app</string>
+    <string name="catalog_action_file_preview_field_path_label" formatted="false">File</string>
+    <string name="catalog_action_file_preview_field_path_hint" formatted="false">For example {{ Photo }} or {{ Pdf }}</string>
 </resources>

@@ -971,4 +971,6 @@
     <string name="shortcut_share_failed">Bu kısayol paylaşım için hazırlanamadı.</string>
     <string name="shortcut_share_send">Gönder</string>
     <string name="shortcut_share_copy">Kopyala</string>
+    <string name="quick_look_done">Bitti</string>
+    <string name="quick_look_open">Şununla aç…</string>
 </resources>

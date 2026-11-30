@@ -217,6 +217,7 @@ private fun declaredActionSummaryRes(actionId: String): Int = when (actionId) {
     "menu.choose",
     "alert.show",
     "result.show",
+    "file.preview",
     "list.choose",
     "date.ask",
     "dictate.text",
@@ -2152,6 +2153,17 @@ private fun registerInteractiveActionMetadata() {
                 ActionField("prompt", R.string.catalog_action_dictate_text_field_prompt_label, hintRes = R.string.catalog_action_dictate_text_field_prompt_hint),
                 ActionField("language", R.string.catalog_action_dictate_text_field_language_label, hintRes = R.string.catalog_action_dictate_text_field_language_hint),
                 ActionField("var", R.string.catalog_action_dictate_text_field_var_label, hintRes = R.string.catalog_action_dictate_text_field_var_hint),
+            ),
+        )
+    )
+    ActionMetadataRegistry.register(
+        ActionMetadata(
+            id = "file.preview",
+            nameRes = R.string.catalog_action_file_preview_name,
+            descriptionRes = R.string.catalog_action_file_preview_description,
+            categoryRes = R.string.catalog_category_file,
+            fields = listOf(
+                ActionField("path", R.string.catalog_action_file_preview_field_path_label, required = true, hintRes = R.string.catalog_action_file_preview_field_path_hint),
             ),
         )
     )

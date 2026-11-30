@@ -8,6 +8,7 @@ import androidx.compose.material.icons.outlined.Alarm
 import androidx.compose.material.icons.outlined.Apps
 import androidx.compose.material.icons.outlined.BatteryStd
 import androidx.compose.material.icons.outlined.QrCode2
+import androidx.compose.material.icons.outlined.Visibility
 import androidx.compose.material.icons.outlined.QrCodeScanner
 import androidx.compose.material.icons.outlined.Bluetooth
 import androidx.compose.material.icons.outlined.Bolt
@@ -65,6 +66,7 @@ private val exactIcons: Map<String, ImageVector> = mapOf(
     "list.choose" to Icons.AutoMirrored.Outlined.List,
     "alert.show" to Icons.Outlined.Info,
     "result.show" to Icons.Outlined.ChatBubbleOutline,
+    "file.preview" to Icons.Outlined.Visibility,
     "date.ask" to Icons.Outlined.Event,
     "dictate.text" to Icons.Outlined.Mic,
     "photo.pick" to Icons.Outlined.Photo,

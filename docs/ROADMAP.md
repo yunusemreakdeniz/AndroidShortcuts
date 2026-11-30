@@ -36,7 +36,7 @@ Her döngü turu bu listeden sıradaki işleri alır; biten satır işaretlenir.
 - [x] Fotoğraf / dosya / kişi seç: Fotoğraf seç (Photos/), Dosya seç (Files/), kişi için contacts.lookup seçici modu
 - [x] Sonucu göster, Uyarı göster
 - [~] Bildirim göster, Sesli oku (var)
-- [ ] Hızlı bakış (dosya/görsel önizleme)
+- [x] Hızlı bakış (file.preview: fotoğraf, PDF ilk sayfa, metin; diğerleri uygun uygulamada)
 
 ## D. Değişkenler ve veri
 - [x] Sihirli değişkenler (çıktı adları kendi dilinde etiketlenir: Seçim, Girdi, Pil; "Eğer" koşulu cümle gibi okunur: "Seçim Kahve ise")

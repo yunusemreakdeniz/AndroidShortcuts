@@ -111,6 +111,7 @@ object ActionCatalog {
         define("calendar.add", ActionCategory.APP, ActionRetrySafety.NEVER, ::AddCalendarEventAction),
         define("file.pick", ActionCategory.FILE, ActionRetrySafety.NEVER, ::PickFileAction),
         define("result.show", ActionCategory.SYSTEM, ActionRetrySafety.NEVER, ::ShowResultAction),
+        define("file.preview", ActionCategory.FILE, ActionRetrySafety.NEVER, ::QuickLookAction),
         define("flow.wait", ActionCategory.FLOW, ActionRetrySafety.NEVER, ::WaitAction),
         // NEVER, not IDEMPOTENT: "toggle" reads the profile again, so a retry flips it back.
         define("profile.set", ActionCategory.FLOW, ActionRetrySafety.NEVER, ::ProfileStatusAction),

@@ -1283,7 +1283,7 @@ internal fun actionTimeoutMs(actionType: String): Long = when {
     actionType == "sound.play" || actionType == "tts.speak" -> MEDIA_ACTION_TIMEOUT_MS
     // Dialogs wait for a person; each reports its own 9-minute limit first.
     actionType == "input.ask" || actionType == "menu.choose" ||
-        actionType == "alert.show" || actionType == "result.show" ||
+        actionType == "alert.show" || actionType == "result.show" || actionType == "file.preview" ||
         actionType == "list.choose" || actionType == "date.ask" || actionType == "dictate.text" ||
         actionType == "photo.pick" || actionType == "photo.take" || actionType == "file.pick" ||
         actionType == "audio.record" -> MEDIA_ACTION_TIMEOUT_MS

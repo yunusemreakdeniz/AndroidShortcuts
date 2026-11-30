@@ -90,7 +90,7 @@ class ActionContractCompletenessTest {
             .map { it.id }
             .toSet()
 
-        assertEquals("all built-in actions must remain registered", 132, registered.size)
+        assertEquals("all built-in actions must remain registered", 133, registered.size)
         assertEquals(
             setOf(
                 "app.archive", "app.unarchive", "array.clear", "battery.get", "brightness.set", "clipboard.get", "clipboard.set",
@@ -110,7 +110,7 @@ class ActionContractCompletenessTest {
 
     @Test
     fun runtimeMetadataAndCapabilitiesResolveFromTheCanonicalDeclaration() {
-        assertEquals(132, ActionCatalog.all.size)
+        assertEquals(133, ActionCatalog.all.size)
         ActionCatalog.all.forEach { definition ->
             val action = definition.factory()
             assertSame(definition, action.definition)

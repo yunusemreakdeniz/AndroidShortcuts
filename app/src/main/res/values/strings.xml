@@ -2214,4 +2214,6 @@
     <string name="shortcut_share_failed">This shortcut could not be prepared for sharing.</string>
     <string name="shortcut_share_send">Send</string>
     <string name="shortcut_share_copy">Copy</string>
+    <string name="quick_look_done">Done</string>
+    <string name="quick_look_open">Open in…</string>
 </resources>

@@ -1035,4 +1035,8 @@
     <string name="catalog_action_audio_record_field_seconds_hint" formatted="false">Boş: Bitti düğmesine dokunana kadar (en çok 8 dakika)</string>
     <string name="catalog_action_audio_record_field_var_label" formatted="false">Şuraya kaydet</string>
     <string name="catalog_action_audio_record_field_var_hint" formatted="false">Değişken adı (varsayılan Recording; Recordings/….m4a gibi bir yol tutar)</string>
+    <string name="catalog_action_file_preview_name" formatted="false">Hızlı bakış</string>
+    <string name="catalog_action_file_preview_description" formatted="false">Fotoğrafı, PDF\'i ya da metin dosyasını gösterir; diğer dosyalar uygun bir uygulamada açılır</string>
+    <string name="catalog_action_file_preview_field_path_label" formatted="false">Dosya</string>
+    <string name="catalog_action_file_preview_field_path_hint" formatted="false">Örneğin {{ Photo }} ya da {{ Pdf }}</string>
 </resources>
