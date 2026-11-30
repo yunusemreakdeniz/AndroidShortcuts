@@ -2115,7 +2115,7 @@ private fun registerInteractiveActionMetadata() {
             categoryRes = R.string.catalog_category_media,
             fields = listOf(
                 ActionField("prompt", R.string.catalog_action_audio_record_field_prompt_label, hintRes = R.string.catalog_action_audio_record_field_prompt_hint),
-                ActionField("seconds", R.string.catalog_action_audio_record_field_seconds_label, FieldType.NUMBER, hintRes = R.string.catalog_action_audio_record_field_seconds_hint),
+                ActionField("seconds", R.string.catalog_action_audio_record_field_seconds_label, FieldType.NUMBER, hintRes = R.string.catalog_action_audio_record_field_seconds_hint, numberRule = integerRule(1L, 480L)),
                 ActionField("var", R.string.catalog_action_audio_record_field_var_label, hintRes = R.string.catalog_action_audio_record_field_var_hint),
             ),
         )
