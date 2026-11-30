@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="catalog_action_qr_create_name" formatted="false">生成二维码</string>
+    <string name="catalog_action_qr_create_description" formatted="false">把文字或链接变成快捷指令文件中的二维码图片</string>
+    <string name="catalog_action_qr_create_field_text_label" formatted="false">文本</string>
+    <string name="catalog_action_qr_create_field_var_label" formatted="false">保存到</string>
+    <string name="catalog_action_qr_read_name" formatted="false">读取二维码</string>
+    <string name="catalog_action_qr_read_description" formatted="false">在照片中查找二维码或条形码并取得其中的文本</string>
+    <string name="catalog_action_qr_read_field_path_label" formatted="false">图片</string>
+    <string name="catalog_action_qr_read_field_var_label" formatted="false">保存到</string>
+    <string name="catalog_action_audio_record_name" formatted="false">录音</string>
+    <string name="catalog_action_audio_record_description" formatted="false">用麦克风录音，直到点按完成或到达设定的时间</string>
+    <string name="catalog_action_audio_record_field_prompt_label" formatted="false">标题</string>
+    <string name="catalog_action_audio_record_field_seconds_label" formatted="false">多少秒后停止</string>
+    <string name="catalog_action_audio_record_field_var_label" formatted="false">保存到</string>
+    <string name="catalog_action_file_preview_name" formatted="false">快速查看</string>
+    <string name="catalog_action_file_preview_description" formatted="false">显示照片、PDF或文本文件；其他文件用合适的应用打开</string>
+    <string name="catalog_action_file_preview_field_path_label" formatted="false">文件</string>
+    <string name="catalog_action_dark_set_name" formatted="false">设置深色模式</string>
+    <string name="catalog_action_dark_set_description" formatted="false">打开或关闭系统深色主题（需要Shizuku）</string>
+    <string name="catalog_action_dark_set_field_state_label" formatted="false">状态</string>
+    <string name="catalog_action_text_translate_name" formatted="false">翻译文本</string>
+    <string name="catalog_action_text_translate_description" formatted="false">最多翻译500个字符。文本会通过互联网发送到MyMemory翻译服务（translated.net）</string>
+    <string name="catalog_action_text_translate_field_text_label" formatted="false">文本</string>
+    <string name="catalog_action_text_translate_field_to_label" formatted="false">目标语言</string>
+    <string name="catalog_action_text_translate_field_from_label" formatted="false">源语言</string>
+    <string name="catalog_action_text_translate_field_from_hint" formatted="false">留空：自动检测语言</string>
+    <string name="catalog_action_text_translate_field_var_label" formatted="false">保存到</string>
+    <string name="shortcut_editor_back">返回</string>
+    <string name="shortcut_editor_details">详细信息</string>
+    <string name="shortcut_editor_run">运行</string>
+    <string name="shortcut_editor_add_action">添加操作</string>
+    <string name="shortcut_editor_move_up">上移</string>
+    <string name="shortcut_editor_move_down">下移</string>
+    <string name="shortcut_editor_delete">删除</string>
+    <string name="shortcut_editor_more">更多</string>
+    <string name="shortcut_editor_rename">重命名</string>
+    <string name="shortcut_editor_delete_shortcut">删除快捷指令</string>
+    <string name="shortcut_add_to_home">添加到主屏幕</string>
+    <string name="shortcut_style_title">颜色和图标</string>
+    <string name="shortcut_style_save">保存</string>
+    <string name="inline_done">完成</string>
+    <string name="inline_more">高级编辑</string>
+    <string name="wizard_next">下一步</string>
+    <string name="wizard_every_day">每天</string>
+    <string name="wizard_weekdays">工作日</string>
+    <string name="wizard_weekend">周末</string>
+    <string name="var_label_battery">电池</string>
+    <string name="var_label_choice">选择</string>
+    <string name="var_label_clipboard">剪贴板</string>
+    <string name="var_label_contact">联系人</string>
+    <string name="var_label_date">日期</string>
+    <string name="var_label_device">设备</string>
+    <string name="var_label_file">文件</string>
+    <string name="var_label_image">图片</string>
+    <string name="var_label_input">输入</string>
+    <string name="var_label_item">项目</string>
+    <string name="var_label_network">网络</string>
+    <string name="var_label_photo">照片</string>
+    <string name="var_label_random">随机</string>
+    <string name="var_label_result">结果</string>
+    <string name="var_label_data">数据</string>
+    <string name="var_label_qr">二维码</string>
+    <string name="var_label_recording">录音</string>
+    <string name="var_label_shortcut_result">快捷指令结果</string>
+    <string name="var_label_translated">译文</string>
+    <string name="cond_eq">是</string>
+    <string name="cond_ne">不是</string>
+    <string name="cond_is_set">有值</string>
+    <string name="cond_not_set">为空</string>
+    <string name="audio_record_title">正在录音</string>
+    <string name="audio_record_done">完成</string>
+    <string name="automation_ask_run">运行</string>
+    <string name="automation_ask_chip">先询问</string>
+    <string name="automation_charging_on">已连接充电器%1$s</string>
+    <string name="automation_charging_off">已断开充电器%1$s</string>
+    <string name="shortcut_share">分享</string>
+    <string name="shortcut_share_send">发送</string>
+    <string name="shortcut_share_copy">复制</string>
+    <string name="quick_look_done">完成</string>
+    <string name="quick_look_open">用其他应用打开…</string>
+</resources>
