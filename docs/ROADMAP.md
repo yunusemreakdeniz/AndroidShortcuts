@@ -39,7 +39,7 @@ Her döngü turu bu listeden sıradaki işleri alır; biten satır işaretlenir.
 - [ ] Hızlı bakış (dosya/görsel önizleme)
 
 ## D. Değişkenler ve veri
-- [~] Sihirli değişkenler (çıktı değişkenleri var; otomatik adlandırma ve etiket arayüzü)
+- [x] Sihirli değişkenler (çıktı adları kendi dilinde etiketlenir: Seçim, Girdi, Pil; "Eğer" koşulu cümle gibi okunur: "Seçim Kahve ise")
 - [~] Metin: birleştir, böl, değiştir, eşleştir (var)
 - [~] Liste/dizi, JSON/sözlük okuma (var)
 - [x] Sözlük oluştur / değer ata (dict.set; okuma Veri oku ile)

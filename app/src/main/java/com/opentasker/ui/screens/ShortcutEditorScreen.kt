@@ -386,12 +386,14 @@ private fun ActionBlock(
                         verticalArrangement = Arrangement.spacedBy(4.dp),
                         modifier = Modifier.padding(top = 4.dp),
                     ) {
-                        parts.forEach { part ->
+                        val operatorLast = stringResource(R.string.cond_operator_position) == "last"
+                        val shown = if (operatorLast && parts.size == 3 && parts[1].word != null) listOf(parts[0], parts[2], parts[1]) else parts
+                        shown.forEach { part ->
                             if (part.variable) {
                                 VariablePill(part.text)
                             } else {
                                 Text(
-                                    text = part.text,
+                                    text = part.word?.let { stringResource(it) } ?: part.text,
                                     style = MaterialTheme.typography.bodyMedium,
                                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                                     maxLines = 2,
@@ -447,13 +449,18 @@ internal fun actionColor(type: String): Color = when (type.substringBefore('.'))
     else -> Color(0xFF15803D)
 }
 
-private data class BlockPart(val text: String, val variable: Boolean)
+private data class BlockPart(val text: String, val variable: Boolean, val word: Int? = null)
 
 private val VARIABLE_REFERENCE = Regex("""\{\{\s*([A-Za-z_][A-Za-z0-9_.]*)\s*\}\}""")
 
 /** The block's arguments as text with `{{ Name }}` references split out as variable pills. */
 private fun blockParts(action: ActionSpec): List<BlockPart> {
     val parts = mutableListOf<BlockPart>()
+    if (action.type == "flow.if") {
+        conditionParts(action.args["condition"].orEmpty())?.let { words ->
+            return words.map { BlockPart(it.text, it.variable, it.word) }
+        }
+    }
     action.args.entries
         .filter { (key, value) -> value.isNotBlank() && key != "var" }
         .take(3)
@@ -492,7 +499,7 @@ private val pillColors = listOf(
 private fun VariablePill(name: String) {
     val (background, text) = pillColors[Math.floorMod(name.hashCode(), pillColors.size)]
     Text(
-        text = name,
+        text = variableDisplayName(name),
         style = MaterialTheme.typography.labelLarge,
         fontWeight = FontWeight.Bold,
         color = text,
