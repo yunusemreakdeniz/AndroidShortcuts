@@ -58,6 +58,7 @@ object AutomationSensitivityRegistry {
         "dictate.text",
         "photo.pick",
         "photo.take",
+        "audio.record",
         "image.resize",
         "pdf.create",
         "qr.create",

@@ -1029,4 +1029,12 @@
     <string name="catalog_action_qr_read_field_path_hint" formatted="false">For example {{ Photo }} from Take Photo</string>
     <string name="catalog_action_qr_read_field_var_label" formatted="false">Save to</string>
     <string name="catalog_action_qr_read_field_var_hint" formatted="false">Variable name (default Qr)</string>
+    <string name="catalog_action_audio_record_name" formatted="false">Record Audio</string>
+    <string name="catalog_action_audio_record_description" formatted="false">Record from the microphone until you tap Done, or for a set time</string>
+    <string name="catalog_action_audio_record_field_prompt_label" formatted="false">Title</string>
+    <string name="catalog_action_audio_record_field_prompt_hint" formatted="false">Optional, shown above the timer</string>
+    <string name="catalog_action_audio_record_field_seconds_label" formatted="false">Stop after (seconds)</string>
+    <string name="catalog_action_audio_record_field_seconds_hint" formatted="false">Empty: until you tap Done (at most 8 minutes)</string>
+    <string name="catalog_action_audio_record_field_var_label" formatted="false">Save to</string>
+    <string name="catalog_action_audio_record_field_var_hint" formatted="false">Variable name (default Recording; holds a path like Recordings/….m4a)</string>
 </resources>

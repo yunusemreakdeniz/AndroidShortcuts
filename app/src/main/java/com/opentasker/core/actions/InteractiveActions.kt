@@ -46,6 +46,7 @@ internal object InteractiveDialogCoordinator {
     const val KIND_PHOTO = "photo"
     const val KIND_FILE = "file"
     const val KIND_CAMERA = "camera"
+    const val KIND_AUDIO = "audio"
     const val EXTRA_DATE_MODE = "com.opentasker.dialog.DATE_MODE"
     const val EXTRA_LANGUAGE = "com.opentasker.dialog.LANGUAGE"
 
@@ -131,6 +132,7 @@ class InteractiveDialogActivity : Activity() {
             InteractiveDialogCoordinator.KIND_PHOTO -> startPhotoPicker()
             InteractiveDialogCoordinator.KIND_FILE -> startFilePicker()
             InteractiveDialogCoordinator.KIND_CAMERA -> startCamera()
+            InteractiveDialogCoordinator.KIND_AUDIO -> startAudio()
             else -> dialog = buildDialog().also { it.show() }
         }
     }
@@ -196,6 +198,34 @@ class InteractiveDialogActivity : Activity() {
             startActivityForResult(recognize, DICTATION_REQUEST)
         } catch (_: android.content.ActivityNotFoundException) {
             reply(InteractiveDialogCoordinator.DialogAnswer.Failed("no speech recognizer is installed"))
+        }
+    }
+
+    private var audio: AudioRecorderSheet? = null
+
+    private fun startAudio() {
+        if (checkSelfPermission(android.Manifest.permission.RECORD_AUDIO) == android.content.pm.PackageManager.PERMISSION_GRANTED) {
+            beginAudio()
+        } else {
+            requestPermissions(arrayOf(android.Manifest.permission.RECORD_AUDIO), AUDIO_PERMISSION_REQUEST)
+        }
+    }
+
+    private fun beginAudio() {
+        audio = AudioRecorderSheet(
+            this,
+            intent.getStringExtra(InteractiveDialogCoordinator.EXTRA_TITLE).orEmpty(),
+            intent.getIntExtra(AudioRecorderSheet.EXTRA_SECONDS, 0),
+        ) { reply(it) }.also { it.start() }
+    }
+
+    override fun onRequestPermissionsResult(requestCode: Int, permissions: Array<out String>, grantResults: IntArray) {
+        super.onRequestPermissionsResult(requestCode, permissions, grantResults)
+        if (requestCode != AUDIO_PERMISSION_REQUEST) return
+        if (grantResults.firstOrNull() == android.content.pm.PackageManager.PERMISSION_GRANTED) {
+            beginAudio()
+        } else {
+            reply(InteractiveDialogCoordinator.DialogAnswer.Failed("microphone permission was not granted"))
         }
     }
 
@@ -441,6 +471,9 @@ class InteractiveDialogActivity : Activity() {
     }
 
     override fun onDestroy() {
+        // Leaving the recorder some other way stops the microphone and drops the half recording.
+        audio?.finish(keep = false)
+        audio = null
         dialog?.setOnDismissListener(null)
         dialog?.dismiss()
         dialog = null
@@ -455,6 +488,7 @@ class InteractiveDialogActivity : Activity() {
         private const val PHOTO_REQUEST = 7412
         private const val FILE_REQUEST = 7413
         private const val CAMERA_REQUEST = 7414
+        private const val AUDIO_PERMISSION_REQUEST = 7415
         private const val MAX_PHOTO_BYTES = 50L * 1024 * 1024
         private val open = ConcurrentHashMap<String, InteractiveDialogActivity>()
 

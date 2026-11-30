@@ -222,6 +222,7 @@ private fun declaredActionSummaryRes(actionId: String): Int = when (actionId) {
     "dictate.text",
     "photo.pick",
     "photo.take",
+    "audio.record",
     "image.resize",
     "pdf.create",
     "qr.create",
@@ -2103,6 +2104,19 @@ private fun registerInteractiveActionMetadata() {
                 ActionField("all_day", R.string.catalog_action_calendar_add_field_all_day_label, FieldType.CHECKBOX),
                 ActionField("location", R.string.catalog_action_calendar_add_field_location_label, hintRes = R.string.catalog_action_calendar_add_field_location_hint),
                 ActionField("notes", R.string.catalog_action_calendar_add_field_notes_label, FieldType.MULTILINE, hintRes = R.string.catalog_action_calendar_add_field_notes_hint),
+            ),
+        )
+    )
+    ActionMetadataRegistry.register(
+        ActionMetadata(
+            id = "audio.record",
+            nameRes = R.string.catalog_action_audio_record_name,
+            descriptionRes = R.string.catalog_action_audio_record_description,
+            categoryRes = R.string.catalog_category_media,
+            fields = listOf(
+                ActionField("prompt", R.string.catalog_action_audio_record_field_prompt_label, hintRes = R.string.catalog_action_audio_record_field_prompt_hint),
+                ActionField("seconds", R.string.catalog_action_audio_record_field_seconds_label, FieldType.NUMBER, hintRes = R.string.catalog_action_audio_record_field_seconds_hint),
+                ActionField("var", R.string.catalog_action_audio_record_field_var_label, hintRes = R.string.catalog_action_audio_record_field_var_hint),
             ),
         )
     )

@@ -29,6 +29,7 @@ private val DEFAULT_VARIABLE_LABELS: Map<String, Int> = mapOf(
     "network" to R.string.var_label_network,
     "pdf" to R.string.var_label_pdf,
     "qr" to R.string.var_label_qr,
+    "recording" to R.string.var_label_recording,
     "photo" to R.string.var_label_photo,
     "random" to R.string.var_label_random,
     "result" to R.string.var_label_result,

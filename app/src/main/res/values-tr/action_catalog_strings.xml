@@ -1027,4 +1027,12 @@
     <string name="catalog_action_qr_read_field_path_hint" formatted="false">Örneğin Fotoğraf çek adımından {{ Photo }}</string>
     <string name="catalog_action_qr_read_field_var_label" formatted="false">Şuraya kaydet</string>
     <string name="catalog_action_qr_read_field_var_hint" formatted="false">Değişken adı (varsayılan Qr)</string>
+    <string name="catalog_action_audio_record_name" formatted="false">Ses kaydet</string>
+    <string name="catalog_action_audio_record_description" formatted="false">Bitti düğmesine dokunana kadar ya da belirli bir süre mikrofondan kayıt alır</string>
+    <string name="catalog_action_audio_record_field_prompt_label" formatted="false">Başlık</string>
+    <string name="catalog_action_audio_record_field_prompt_hint" formatted="false">İsteğe bağlı, sayacın üstünde görünür</string>
+    <string name="catalog_action_audio_record_field_seconds_label" formatted="false">Şu kadar sonra dur (saniye)</string>
+    <string name="catalog_action_audio_record_field_seconds_hint" formatted="false">Boş: Bitti düğmesine dokunana kadar (en çok 8 dakika)</string>
+    <string name="catalog_action_audio_record_field_var_label" formatted="false">Şuraya kaydet</string>
+    <string name="catalog_action_audio_record_field_var_hint" formatted="false">Değişken adı (varsayılan Recording; Recordings/….m4a gibi bir yol tutar)</string>
 </resources>

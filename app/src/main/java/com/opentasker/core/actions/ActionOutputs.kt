@@ -410,6 +410,9 @@ internal fun declaredActionOutputs(actionId: String): List<ActionOutputDefinitio
     "qr.read" -> listOf(
         output("text", ActionValueType.TEXT, nameArgumentKeys = listOf("var"), defaultName = "Qr"),
     )
+    "audio.record" -> listOf(
+        output("path", ActionValueType.TEXT, nameArgumentKeys = listOf("var"), defaultName = "Recording"),
+    )
     "pdf.create" -> listOf(
         output("path", ActionValueType.TEXT, nameArgumentKeys = listOf("var"), defaultName = "Pdf"),
     )

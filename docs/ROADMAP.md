@@ -66,7 +66,7 @@ Her döngü turu bu listeden sıradaki işleri alır; biten satır işaretlenir.
 - [~] Fotoğraf çek (sistem kamerası, Photos/); video kaydet sırada
 - [~] Görseli yeniden boyutlandır ve jpg/png dönüştür; kırpma sırada
 - [x] QR kod oluştur ve oku (qr.create, qr.read; ZXing core, Google servisi gerekmez; kamera için Fotoğraf çek + QR kodu oku)
-- [ ] Ses kaydı
+- [x] Ses kaydı (audio.record: sayaçlı Bitti/Vazgeç penceresi, isteğe bağlı süre; Recordings/….m4a)
 - [~] Müzik kontrolü (oynat/duraklat/sonraki var)
 - [~] PDF oluştur: metinden çok sayfalı A4 (pdf.create); görselden PDF sırada
 - [ ] Metni çevir (çevrimdışı veya servis)

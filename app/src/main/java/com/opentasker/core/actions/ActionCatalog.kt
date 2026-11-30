@@ -103,6 +103,7 @@ object ActionCatalog {
         define("dictate.text", ActionCategory.SYSTEM, ActionRetrySafety.NEVER, ::DictateTextAction),
         define("photo.pick", ActionCategory.MEDIA, ActionRetrySafety.NEVER, ::PickPhotoAction),
         define("photo.take", ActionCategory.MEDIA, ActionRetrySafety.NEVER, ::TakePhotoAction),
+        define("audio.record", ActionCategory.MEDIA, ActionRetrySafety.NEVER, ::RecordAudioAction),
         define("image.resize", ActionCategory.MEDIA, ActionRetrySafety.IDEMPOTENT, ::ResizeImageAction),
         define("pdf.create", ActionCategory.FILE, ActionRetrySafety.IDEMPOTENT, ::MakePdfAction),
         define("qr.create", ActionCategory.MEDIA, ActionRetrySafety.IDEMPOTENT, ::MakeQrCodeAction),
